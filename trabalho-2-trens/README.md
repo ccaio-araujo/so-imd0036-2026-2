@@ -35,4 +35,4 @@ docs/enunciado.pdf       especificação do trabalho
 
 ## Vídeos
 - Compilando e testando: https://youtu.be/Zf3MXf7-7rA
-- Explicação do trabalho: https://youtu.be/y-odEbPwt2c
+
