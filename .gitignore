@@ -1,0 +1,15 @@
+# binários e builds
+varredor
+build/
+*.o
+# temporários dos programas
+parcial_*.txt
+# Qt Creator (configuração local da máquina)
+*.user
+*.user.*
+*_user.*
+CMakeLists.txt.user
+moc_*
+ui_*.h
+Makefile.Debug
+Makefile.Release
